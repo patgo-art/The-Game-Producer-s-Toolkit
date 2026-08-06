@@ -41,19 +41,19 @@ Hi! This repository is my "logbook" and laboratory. Welcome!
 This is a space where I document what I learn and practice regarding game production. The idea here is not to dictate rules, but to share processes, tools, and mistakes that can help teams work better and with less stress. I believe the producer's role is to be a facilitator. We are not the "owners" of the truth, but rather the bridge that connects talent from art, programming, and design to make the game actually happen.
 
 🤝 Why share?
-Game development is a complex and often unpredictable field.
-Creating a community of practice among producers helps solve problems before they reach the team, filtering the noise and keeping the focus on what truly matters.
+- Game development is a complex and often unpredictable field.
+- Creating a community of practice among producers helps solve problems before they reach the team, filtering the noise and keeping the focus on what truly matters.
 
 🛠️ What you’ll find here:
-Adaptive Methodologies: Notes on Agile, Scrum, and Kanban, focused on how to adjust these frameworks to the reality and needs of each team instead of strictly following manuals.
-Decision Making: Studies on the OODA Loop (Observe, Orient, Decide, Act) to handle uncertainty in an agile and conscious way.
-Problem Solving: Application of the "5 Whys" technique to find the root cause of technical or communication challenges.
-Operational Tools: Tips for organizing in tools like Jira, Excel, and Miro, aiming to automate bureaucratic tasks and gain time for creative work.
+- Adaptive Methodologies: Notes on Agile, Scrum, and Kanban, focused on how to adjust these frameworks to the reality and needs of each team instead of strictly following manuals.
+- Decision Making: Studies on the OODA Loop (Observe, Orient, Decide, Act) to handle uncertainty in an agile and conscious way.
+- Problem Solving: Application of the "5 Whys" technique to find the root cause of technical or communication challenges.
+- Operational Tools: Tips for organizing in tools like Jira, Excel, and Miro, aiming to automate bureaucratic tasks and gain time for creative work.
 
 🧠 The Philosophy of "I don't know"
-One of the most powerful tools I've learned is honesty. As producers, we are connection points, but we are rarely the top technical experts in the room.
-Because of this, I highly value the "golden words": "I’ll look into that" or "I’ll think on it". These allow us to make decisions based on data, not just pressure.
+- One of the most powerful tools I've learned is honesty. As producers, we are connection points, but we are rarely the top technical experts in the room.
+- Because of this, I highly value the "golden words": "I’ll look into that" or "I’ll think on it". These allow us to make decisions based on data, not just pressure.
 
 🌱 Health and Sustainability
-Producing games carries a heavy emotional burden.
-Therefore, I include notes on the HOPES routine (Health, Optimism, Patience, Exercise, and Execution), viewing it as a way to keep the "machine" (ourselves) functioning so we can be the anchor of stability the team needs.
+- Producing games carries a heavy emotional burden.
+- Therefore, I include notes on the HOPES routine (Health, Optimism, Patience, Exercise, and Execution), viewing it as a way to keep the "machine" (ourselves) functioning so we can be the anchor of stability the team needs.
