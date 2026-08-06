@@ -22,13 +22,6 @@ Um bom produtor deve dominar o lado humano do desenvolvimento:
 >> Liderança por Humildade: Construir confiança através da escuta ativa e da transparência, agindo como um mentor;
 >> Gestão de Crises: Manter a calma durante o "incêndio" e evitar que o estresse pessoal afete a moral da equipe.
 
-🧘 Saúde e Performance (HOPES)
-A produção é uma carga emocional pesada. Documento aqui a rotina HOPES para a "manutenção da máquina":
-Healthy Diet (Dieta Saudável)
-Optimism (Otimismo inabalável)
-Patience (Paciência e meditação)
-Exercise (Exercício físico regular)
-Self-Execution (Execução e disciplina pessoal)
 
 
 (EN)
@@ -55,10 +48,3 @@ A good producer must master the human side of development:
 >> Killing your Darlings: Having the courage to cut features that do not serve the core vision, while clearly communicating the consequences;
 >> Leadership through Humility: Building trust through active listening and transparency, acting as a mentor to the team;
 >> Crisis Management: Maintaining calm during "fires" and preventing personal stress from affecting team morale.
-
-🧘 Health and Performance (HOPES)
-Production carries a heavy emotional burden. I document here the HOPES routine for "machine maintenance" —a framework for professional resilience:
->> Healthy Diet
->> Optimism (Unshakeable optimism)
->> Patience (Patience and meditation)
->> Exercise (Regular physical activity)Self-Execution (Execution and personal discipline)
